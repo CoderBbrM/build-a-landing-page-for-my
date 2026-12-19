@@ -28,6 +28,30 @@
       "created_at": "2026-12-19T18:04:27.074Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "96599a98-1077-4474-8cf4-eff2a2fb8211",
+      "role": "user",
+      "content": "Build a landing page for my business",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-19T18:04:54.634Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "7ff50c0d-ed7b-4e9b-ad8f-11bea7f2e52a",
+      "role": "agent",
+      "content": "The agent started on a machine in a place Google doesn't serve, so it couldn't answer.\nSend your message again — the next one usually starts somewhere else.",
+      "status": "error",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "96599a98-1077-4474-8cf4-eff2a2fb8211",
+      "created_at": "2026-12-19T18:04:57.066Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
