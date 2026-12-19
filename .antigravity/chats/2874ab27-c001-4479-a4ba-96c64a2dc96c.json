@@ -3,6 +3,31 @@
   "name": "Build a landing page for my",
   "createdAt": "2026-12-19T18:00:58.114Z",
   "filename": "2874ab27-c001-4479-a4ba-96c64a2dc96c.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "4f529b7d-b663-4896-8c39-06327ea37a83",
+      "role": "user",
+      "content": "Build a landing page for my business",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-19T18:04:23.683Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "713f44db-e688-47d3-8f7c-7a4c186092ed",
+      "role": "agent",
+      "content": "The agent started on a machine in a place Google doesn't serve, so it couldn't answer.\nSend your message again — the next one usually starts somewhere else.",
+      "status": "error",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "4f529b7d-b663-4896-8c39-06327ea37a83",
+      "created_at": "2026-12-19T18:04:27.074Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
